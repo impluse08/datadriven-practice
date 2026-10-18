@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pranav_sarwe), committed h
 
 | Week | Score | Rank | |
 |---|---:|---|---|
-| [Week 5: The Close](./weekly/week-05-the-close) | 0.7408 | #2 of 13 | [brief](https://datadriven.io/community/week-5) |
+| [Week 5: The Close](./weekly/week-05-the-close) | 0.7408 | #3 of 13 | [brief](https://datadriven.io/community/week-5) |
 | [Week 4: The Interface](./weekly/week-04-the-interface) | 0.5922 | #4 of 6 | [brief](https://datadriven.io/community/week-4) |
 | [Week 3: The Register](./weekly/week-03-the-register) | 0.8469 | #5 of 14 | [brief](https://datadriven.io/community/week-3) |
 

@@ -11,10 +11,10 @@ You're a data engineer at a card payments company. Every night, a job copies the
 | | |
 |---|---|
 | Score | 0.7408 |
-| Rank | #2 of 13, top 15% |
-| Points | +150 |
+| Rank | #3 of 13, top 23% |
+| Points | +120 |
 | Rows built | 149,954 of 155,981 |
-| Work per raw row | 51x median |
+| Work per raw row | 3.4x median |
 | Statements | 4 |
 | Scored | 2026-10-18 |
 
