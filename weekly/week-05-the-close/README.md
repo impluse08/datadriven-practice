@@ -117,7 +117,7 @@ Every condition in the data, ordered by what it cost. "Handled" means its record
 
 **Blank refs that hold text.** A checkout with no order sends whatever its form held: an empty string, a dash, N/A. Inside JSON those are values, and only the reader can decide that they mean nothing.
 
-**A night the copy never came.** The merchant copy failed 1 night and the landing stayed empty until the next. A pipeline that reads the night's copy as the state of the merchants that night finds none; one that keeps the night before, or checks the copy before it trusts it, knows better.
+**A night the copy never came.** The merchant copy failed on some nights and the landing stayed empty until the next one came. A pipeline that reads the night's copy as the state of the merchants that night finds none; one that keeps the night before, or checks the copy before it trusts it, knows better.
 
 **JSON cut at the field width.** The landing column for metadata has a fixed width, and the load cuts what does not fit. What is left is not JSON, and a JSON function handed it raises and takes the whole task with it.
 
