@@ -1,8 +1,8 @@
-# Longest Running Pipeline
+# Taking Its Sweet Time
 
-*One pipeline outlasted them all.*
+*The slowest pipeline jumps the queue*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/longest_running_pipeline)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/taking_its_sweet_time)
 
 ## How it went
 
