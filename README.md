@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pranav_sarwe), committed h
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-04 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-04 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-09-24 |
-| [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-09-24 |
+| [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-09-24 |
 
 <!-- datadriven:index:end -->
 
