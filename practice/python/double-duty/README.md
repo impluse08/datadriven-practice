@@ -1,6 +1,6 @@
 # Double Duty
 
-*Split the money. Some wore two hats.*
+*Your new teammate takes half*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/double_duty)
 
