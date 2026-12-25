@@ -1,6 +1,6 @@
 # The First Encounter
 
-*Every character has a story - but only if you remember where it started.*
+*Only the first hello made history*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_first_encounter)
 
